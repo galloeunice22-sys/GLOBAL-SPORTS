@@ -1,0 +1,1225 @@
+
+
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#0b1018">
+
+<meta name="description" content="GLOBAL SPORTS : le média sportif international. Actualités, résultats, statistiques et analyses.">
+
+<title>GLOBAL SPORTS — Le sport ne s'arrête jamais</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =================================
+
+   1. COULEURS ET THÈME AUTOMATIQUE
+
+================================= */
+
+:root {
+
+  color-scheme: dark;
+
+  --bg: #090e15;
+
+  --surface: #111a26;
+
+  --surface2: #182332;
+
+  --text: #f5f7fa;
+
+  --muted: #a5b0bf;
+
+  --border: #293647;
+
+  --red: #ed343d;
+
+  --red-hover: #ff4c55;
+
+  --header: #0d141e;
+
+  --shadow: 0 8px 28px rgba(0,0,0,.18);
+
+}
+
+@media (prefers-color-scheme: light) {
+
+  :root {
+
+    color-scheme: light;
+
+    --bg: #f3f5f8;
+
+    --surface: #ffffff;
+
+    --surface2: #e9edf3;
+
+    --text: #18212e;
+
+    --muted: #687486;
+
+    --border: #dce2e9;
+
+    --red: #dc2632;
+
+    --red-hover: #b91c28;
+
+    --header: #ffffff;
+
+    --shadow: 0 8px 28px rgba(20,35,55,.07);
+
+  }
+
+}
+
+/* =================================
+
+   2. BASE
+
+================================= */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+  scroll-padding-top: 90px;
+
+}
+
+body {
+
+  background: var(--bg);
+
+  color: var(--text);
+
+  font-family: 'Inter', Arial, sans-serif;
+
+  transition: background .25s, color .25s;
+
+}
+
+a {
+
+  text-decoration: none;
+
+  color: inherit;
+
+}
+
+button, input {
+
+  font: inherit;
+
+}
+
+img {
+
+  max-width: 100%;
+
+}
+
+/* =================================
+
+   3. BARRE SUPÉRIEURE
+
+================================= */
+
+.top-line {
+
+  height: 4px;
+
+  background: linear-gradient(90deg, var(--red), #ff8548, transparent);
+
+}
+
+header {
+
+  background: var(--header);
+
+  border-bottom: 1px solid var(--border);
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+  box-shadow: var(--shadow);
+
+}
+
+.header-inner {
+
+  max-width: 1300px;
+
+  margin: auto;
+
+  min-height: 75px;
+
+  padding: 12px 4%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+}
+
+.logo {
+
+  font-family: 'Barlow Condensed', sans-serif;
+
+  font-size: 31px;
+
+  font-weight: 900;
+
+  letter-spacing: -1px;
+
+  white-space: nowrap;
+
+}
+
+.logo span {
+
+  color: var(--red);
+
+}
+
+nav {
+
+  display: flex;
+
+  gap: 22px;
+
+  align-items: center;
+
+}
+
+nav a {
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  color: var(--muted);
+
+  transition: color .2s;
+
+}
+
+nav a:hover,
+
+nav a.active {
+
+  color: var(--red);
+
+}
+
+.header-right {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+}
+
+.search-button {
+
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: 50%;
+
+  background: var(--surface2);
+
+  border: 1px solid var(--border);
+
+  color: var(--text);
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+}
+
+/* =================================
+
+   4. FLASH SPORT
+
+================================= */
+
+.flash-bar {
+
+  background: var(--surface);
+
+  border-bottom: 1px solid var(--border);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 12px 4%;
+
+  overflow: hidden;
+
+}
+
+.flash-label {
+
+  background: var(--red);
+
+  color: white;
+
+  padding: 7px 10px;
+
+  font-size: 10px;
+
+  font-weight: 900;
+
+  letter-spacing: 1px;
+
+  flex-shrink: 0;
+
+}
+
+.flash-text {
+
+  font-size: 12px;
+
+  color: var(--muted);
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+}
+
+/* =================================
+
+   5. CONTENU PRINCIPAL
+
+================================= */
+
+main {
+
+  max-width: 1300px;
+
+  margin: auto;
+
+  padding: 30px 4%;
+
+}
+
+.section {
+
+  margin-top: 42px;
+
+}
+
+.section-heading {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  margin-bottom: 19px;
+
+}
+
+.section-heading h2 {
+
+  font-family: 'Barlow Condensed', sans-serif;
+
+  font-size: 30px;
+
+  text-transform: uppercase;
+
+  font-weight: 900;
+
+}
+
+.section-heading h2 span {
+
+  color: var(--red);
+
+}
+
+.section-heading a {
+
+  font-size: 11px;
+
+  color: var(--red);
+
+  font-weight: 800;
+
+}
+
+/* =================================
+
+   6. GRANDE ACTUALITÉ
+
+================================= */
+
+.hero {
+
+  min-height: 450px;
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  background:
+
+    linear-gradient(0deg, rgba(0,0,0,.93), rgba(0,0,0,.03) 100%),
+
+    url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600&auto=format&fit=crop') center/cover;
+
+  border: 1px solid var(--border);
+
+}
+
+.hero-content {
+
+  padding: 35px;
+
+  max-width: 800px;
+
+  color: white;
+
+}
+
+.hero-tag {
+
+  display: inline-block;
+
+  background: var(--red);
+
+  padding: 7px 11px;
+
+  font-size: 10px;
+
+  font-weight: 900;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 16px;
+
+}
+
+.hero h1 {
+
+  font-family: 'Barlow Condensed', sans-serif;
+
+  font-size: clamp(43px, 7vw, 76px);
+
+  line-height: .95;
+
+  font-weight: 900;
+
+  text-transform: uppercase;
+
+  margin-bottom: 16px;
+
+}
+
+.hero p {
+
+  font-size: 14px;
+
+  line-height: 1.7;
+
+  color: #e0e4eb;
+
+  max-width: 590px;
+
+}
+
+.hero-info {
+
+  margin-top: 19px;
+
+  font-size: 11px;
+
+  color: #c2cbd7;
+
+}
+
+/* =================================
+
+   7. CARTES ACTUALITÉS
+
+================================= */
+
+.news-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+
+}
+
+.news-card {
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow);
+
+  transition: transform .2s, border-color .2s;
+
+}
+
+.news-card:hover {
+
+  transform: translateY(-5px);
+
+  border-color: var(--red);
+
+}
+
+.news-card img {
+
+  width: 100%;
+
+  height: 195px;
+
+  object-fit: cover;
+
+  display: block;
+
+}
+
+.news-content {
+
+  padding: 18px;
+
+}
+
+.category {
+
+  color: var(--red);
+
+  font-size: 10px;
+
+  font-weight: 900;
+
+  letter-spacing: 1px;
+
+}
+
+.news-card h3 {
+
+  font-family: 'Barlow Condensed', sans-serif;
+
+  font-size: 25px;
+
+  line-height: 1.08;
+
+  text-transform: uppercase;
+
+  margin: 11px 0;
+
+}
+
+.news-card p {
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+
+}
+
+.news-meta {
+
+  margin-top: 15px;
+
+  padding-top: 12px;
+
+  border-top: 1px solid var(--border);
+
+  font-size: 10px;
+
+  color: var(--muted);
+
+}
+
+/* =================================
+
+   8. DISCIPLINES SPORTIVES
+
+================================= */
+
+.sports-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 13px;
+
+}
+
+.sport-card {
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+
+  border-radius: 10px;
+
+  padding: 20px;
+
+  min-height: 120px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: flex-end;
+
+  transition: .2s;
+
+}
+
+.sport-card:hover {
+
+  border-color: var(--red);
+
+  transform: translateY(-3px);
+
+}
+
+.sport-card strong {
+
+  font-family: 'Barlow Condensed', sans-serif;
+
+  font-size: 25px;
+
+  text-transform: uppercase;
+
+}
+
+.sport-card small {
+
+  color: var(--muted);
+
+  margin-top: 6px;
+
+  font-size: 10px;
+
+}
+
+/* =================================
+
+   9. BLOCS DIRECT ET IA
+
+================================= */
+
+.feature-card {
+
+  padding: 27px;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  box-shadow: var(--shadow);
+
+}
+
+.feature-card h3 {
+
+  font-family: 'Barlow Condensed', sans-serif;
+
+  font-size: 32px;
+
+  text-transform: uppercase;
+
+  margin: 10px 0;
+
+}
+
+.feature-card p {
+
+  font-size: 13px;
+
+  line-height: 1.7;
+
+  color: var(--muted);
+
+}
+
+.feature-label {
+
+  font-size: 10px;
+
+  color: var(--red);
+
+  font-weight: 900;
+
+  letter-spacing: 1px;
+
+}
+
+/* =================================
+
+   10. PIED DE PAGE
+
+================================= */
+
+footer {
+
+  margin-top: 55px;
+
+  padding: 35px 4%;
+
+  border-top: 1px solid var(--border);
+
+  background: var(--surface);
+
+  text-align: center;
+
+}
+
+footer p {
+
+  font-size: 11px;
+
+  color: var(--muted);
+
+  margin-top: 10px;
+
+}
+
+/* =================================
+
+   11. ADAPTATION MOBILE
+
+================================= */
+
+@media(max-width: 760px) {
+
+  .header-inner {
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+  }
+
+  nav {
+
+    width: 100%;
+
+    gap: 17px;
+
+    overflow-x: auto;
+
+    padding-bottom: 5px;
+
+  }
+
+  nav a {
+
+    white-space: nowrap;
+
+    font-size: 10px;
+
+  }
+
+  .header-right {
+
+    position: absolute;
+
+    right: 4%;
+
+    top: 15px;
+
+  }
+
+  main {
+
+    padding: 22px 4%;
+
+  }
+
+  .hero {
+
+    min-height: 400px;
+
+  }
+
+  .hero-content {
+
+    padding: 22px;
+
+  }
+
+  .news-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .news-card img {
+
+    height: 220px;
+
+  }
+
+  .sports-grid {
+
+    grid-template-columns: repeat(2, 1fr);
+
+  }
+
+  .section {
+
+    margin-top: 33px;
+
+  }
+
+  .section-heading h2 {
+
+    font-size: 27px;
+
+  }
+
+}
+
+@media(max-width: 360px) {
+
+  .logo {
+
+    font-size: 27px;
+
+  }
+
+  .sports-grid {
+
+    grid-template-columns: 1fr 1fr;
+
+  }
+
+  .hero h1 {
+
+    font-size: 43px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="top-line"></div>
+
+<header>
+
+  <div class="header-inner">
+
+    <a href="#accueil" class="logo">
+
+      GLOBAL <span>SPORTS</span>
+
+    </a>
+
+    <nav>
+
+      <a class="active" href="#accueil">Accueil</a>
+
+      <a href="#actualites">Actualités</a>
+
+      <a href="#direct">Direct</a>
+
+      <a href="#sports">Sports</a>
+
+      <a href="#esport">E-sport</a>
+
+      <a href="#analyses">Analyses IA</a>
+
+    </nav>
+
+    <div class="header-right">
+
+      <button class="search-button" aria-label="Recherche">⌕</button>
+
+    </div>
+
+  </div>
+
+</header>
+
+<div class="flash-bar">
+
+  <span class="flash-label">FLASH SPORT</span>
+
+  <span class="flash-text">
+
+    Le sport mondial, les grandes nouvelles et les performances du jour.
+
+  </span>
+
+</div>
+
+<main id="accueil">
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <span class="hero-tag">LE MÉDIA SPORTIF INTERNATIONAL</span>
+
+      <h1>
+
+        LE SPORT<br>
+
+        NE S'ARRÊTE<br>
+
+        JAMAIS.
+
+      </h1>
+
+      <p>
+
+        Toute l'actualité sportive internationale.
+
+        Les exploits historiques, les grandes compétitions,
+
+        les résultats et les analyses qui font parler le monde.
+
+      </p>
+
+      <div class="hero-info">
+
+        GLOBAL SPORTS — L'INFORMATION AU CŒUR DU SPORT
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="actualites">
+
+    <div class="section-heading">
+
+      <h2>À la <span>une</span></h2>
+
+      <a href="#actualites">Toute l'actualité →</a>
+
+    </div>
+
+    <div class="news-grid">
+
+      <article class="news-card">
+
+        <img
+
+          src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&auto=format&fit=crop"
+
+          alt="Terrain de football"
+
+          loading="lazy">
+
+        <div class="news-content">
+
+          <div class="category">FOOTBALL</div>
+
+          <h3>La planète football ne dort jamais</h3>
+
+          <p>
+
+            Les grands événements, les transferts,
+
+            les clubs et les sélections nationales.
+
+          </p>
+
+          <div class="news-meta">Rubrique football</div>
+
+        </div>
+
+      </article>
+
+      <article class="news-card">
+
+        <img
+
+          src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=900&auto=format&fit=crop"
+
+          alt="Basketball"
+
+          loading="lazy">
+
+        <div class="news-content">
+
+          <div class="category">BASKETBALL</div>
+
+          <h3>Les stars du basket sous les projecteurs</h3>
+
+          <p>
+
+            Performances, compétitions et actualités
+
+            des grands championnats.
+
+          </p>
+
+          <div class="news-meta">Rubrique basketball</div>
+
+        </div>
+
+      </article>
+
+      <article class="news-card">
+
+        <img
+
+          src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=900&auto=format&fit=crop"
+
+          alt="Piscine de compétition"
+
+          loading="lazy">
+
+        <div class="news-content">
+
+          <div class="category">NATATION</div>
+
+          <h3>Les champions repoussent les limites</h3>
+
+          <p>
+
+            Records, compétitions et performances
+
+            qui marquent l'histoire.
+
+          </p>
+
+          <div class="news-meta">Rubrique natation</div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="sports">
+
+    <div class="section-heading">
+
+      <h2>Explorez les <span>sports</span></h2>
+
+    </div>
+
+    <div class="sports-grid">
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Football</strong>
+
+        <small>Clubs et sélections</small>
+
+      </a>
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Basketball</strong>
+
+        <small>NBA et compétitions</small>
+
+      </a>
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Tennis</strong>
+
+        <small>Tournois mondiaux</small>
+
+      </a>
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Athlétisme</strong>
+
+        <small>Records et performances</small>
+
+      </a>
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Natation</strong>
+
+        <small>Championnats mondiaux</small>
+
+      </a>
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Rugby</strong>
+
+        <small>Clubs et nations</small>
+
+      </a>
+
+      <a href="#actualites" class="sport-card">
+
+        <strong>Motorsport</strong>
+
+        <small>F1 et autres disciplines</small>
+
+      </a>
+
+      <a href="#esport" class="sport-card">
+
+        <strong>E-sport</strong>
+
+        <small>Jeux et compétitions</small>
+
+      </a>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="direct">
+
+    <div class="feature-card">
+
+      <div class="feature-label">GLOBAL SPORTS — EN DIRECT</div>
+
+      <h3>Chaque seconde compte.</h3>
+
+      <p>
+
+        Scores, calendriers, résultats et événements en direct.
+
+        Les données seront intégrées depuis des fournisseurs fiables.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="esport">
+
+    <div class="feature-card">
+
+      <div class="feature-label">UNIVERS E-SPORT</div>
+
+      <h3>Le jeu devient compétition.</h3>
+
+      <p>
+
+        League of Legends, Valorant, Counter-Strike 2,
+
+        Dota 2, Mobile Legends et bien d'autres.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="analyses">
+
+    <div class="feature-card">
+
+      <div class="feature-label">INTELLIGENCE SPORTIVE</div>
+
+      <h3>Les données. L'analyse. La précision.</h3>
+
+      <p>
+
+        Statistiques avancées, probabilités et analyses IA.
+
+        Les informations journalistiques resteront séparées
+
+        des prédictions.
+
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="logo">GLOBAL <span>SPORTS</span></div>
+
+  <p>LE SPORT NE S'ARRÊTE JAMAIS.</p>
+
+  <p>© 2026 GLOBAL SPORTS — Projet en développement</p>
+
+</footer>
+
+</body>
+
+</html>
